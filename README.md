@@ -4,7 +4,7 @@ Mainland China IPv4 address ranges used by the TPVPN mobile apps to decide which
 connections go direct (not through the VPN). This repository exists to publish the
 adapted table openly, as required by its license.
 
-- `cn_ipv4.txt` — one CIDR per line, sorted, 3,882 ranges, version `20261128-ec08b00a`.
+- `cn_ipv4.txt` — one CIDR per line, sorted, 3,882 ranges. SHA-256 `0cb277c7c6a9f64f19bf567969f20a9975934397e39f14f4877fa857fb743e2a` (identify this table by its hash; TPVPN's internal rule-bundle version also covers other data and may change while this file does not).
 
 ## Source and license
 
